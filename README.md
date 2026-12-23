@@ -7,10 +7,10 @@ I love pixel games, so I make my own.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://iambmys9.github.io/land-and-crown/"><img src="https://raw.githubusercontent.com/iambmys9/land-and-crown/main/docs/estate.png" alt="Land and Crown"></a>
+      <a href="https://github.com/iambmys9/land-and-crown"><img src="https://raw.githubusercontent.com/iambmys9/land-and-crown/main/docs/estate.png" alt="Land and Crown"></a>
       <h3>Land and Crown</h3>
       <p>Trade, build a castle and rise from serf to king.</p>
-      <p><a href="https://iambmys9.github.io/land-and-crown/"><b>▶ Play</b></a> · <a href="https://github.com/iambmys9/land-and-crown">Code</a></p>
+      <p><a href="https://github.com/iambmys9/land-and-crown">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/iambmys9/pure-chance"><img src="assets/pure-chance.png" alt="Pure Chance"></a>
