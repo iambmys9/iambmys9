@@ -13,7 +13,15 @@ I love pixel games, so I make my own.
       <p><a href="https://iambmys9.github.io/land-and-crown/"><b>▶ Play</b></a> · <a href="https://github.com/iambmys9/land-and-crown">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/next.svg" alt="The next game, still loading">
+      <a href="https://github.com/iambmys9/pure-chance"><img src="assets/pure-chance.png" alt="Pure Chance"></a>
+      <h3>Pure Chance</h3>
+      <p>Toss a coin fed by quantum noise. It says do it or don't.</p>
+      <p><a href="https://github.com/iambmys9/pure-chance">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="assets/next.svg" width="50%" alt="The next game, still loading">
       <h3>Next game</h3>
       <p>More pixel games are on the way.</p>
     </td>
